@@ -1,16 +1,92 @@
-## Hi there 👋
 
-<!--
-**AumMange01/AumMange01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# AUM MANGE
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Cybersecurity;Systems+Engineering;Computing+Infrastructure;Understand.+Build.+Secure." alt="Typing SVG" />
+
+</div>
+
+---
+
+## About Me
+
+Computer Science undergraduate exploring the intersection of cybersecurity, systems engineering, and computing infrastructure.
+
+My interests lie in understanding how computing systems operate, how infrastructure is designed, and how security can be integrated into its architecture.
+
+Currently developing practical experience through self-hosted infrastructure, network analysis, and security experimentation.
+
+```yaml
+name: Aum Mange
+education: B.Tech Computer Science
+interests:
+  - Cybersecurity
+  - Systems Engineering
+  - Computing Infrastructure
+  - Network Security
+  - Automation
+current_project: MARK ONE
+```
+
+---
+
+## Technical Environment
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,kali,docker,python,bash,git,github,js,react,nodejs,mongodb,mysql&perline=7" />
+
+</div>
+
+---
+
+## Current Project
+
+### MARK ONE — Self-Hosted Infrastructure
+
+A personal home lab developed by repurposing legacy hardware into a Linux-based server for private cloud storage, infrastructure management, and cybersecurity experimentation.
+
+**Implemented**
+- Ubuntu Server deployment
+- Remote administration through SSH
+- Docker containerization
+- CasaOS management interface
+- Personal cloud storage
+- Network configuration and troubleshooting
+
+**Planned**
+- Secure remote access
+- Automated system monitoring
+- Backup automation
+- Security monitoring and log analysis
+
+---
+
+## Areas of Exploration
+
+- Linux system administration
+- Network architecture and security
+- Security operations and incident detection
+- Infrastructure automation
+- Computer architecture
+
+---
+
+## GitHub Analytics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=AumMange01&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AumMange01&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+<div align="center">
+
+*Understanding technology beyond abstraction.*
+
+</div>
