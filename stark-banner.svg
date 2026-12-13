@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350" role="img" aria-labelledby="title desc">
+<title id="title">Aum Mange — Engineering Portfolio</title><desc id="desc">Animated blue reactor interface with rotating rings, radar sweep and scanning beam.</desc>
+<defs>
+ <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#173449" stroke-width=".6"/></pattern>
+ <radialGradient id="halo"><stop stop-color="#155e75"/><stop offset="1" stop-color="#060b13"/></radialGradient>
+ <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#38bdf8" stop-opacity="0"/><stop offset=".8" stop-color="#38bdf8" stop-opacity=".12"/><stop offset="1" stop-color="#7dd3fc" stop-opacity=".5"/></linearGradient>
+ <clipPath id="panel"><rect x="12" y="12" width="976" height="326" rx="8"/></clipPath>
+</defs>
+<rect width="1000" height="350" rx="12" fill="#060b13"/>
+<rect x="12" y="12" width="976" height="326" fill="url(#grid)"/>
+<circle cx="180" cy="175" r="150" fill="url(#halo)"><animate attributeName="opacity" values=".65;1;.65" dur="4s" repeatCount="indefinite"/></circle>
+<g fill="none" stroke="#38bdf8">
+ <circle cx="180" cy="175" r="137" stroke-width="1" stroke-dasharray="2 10"/>
+ <g><circle cx="180" cy="175" r="122" stroke-width="2" stroke-dasharray="70 18 12 18"/><animateTransform attributeName="transform" type="rotate" from="0 180 175" to="360 180 175" dur="18s" repeatCount="indefinite"/></g>
+ <g><circle cx="180" cy="175" r="105" stroke="#7dd3fc" stroke-width="5" stroke-dasharray="40 26"/><animateTransform attributeName="transform" type="rotate" from="360 180 175" to="0 180 175" dur="12s" repeatCount="indefinite"/></g>
+ <g><circle cx="180" cy="175" r="88" stroke-width="2" stroke-dasharray="10 8 35 12"/><animateTransform attributeName="transform" type="rotate" from="0 180 175" to="360 180 175" dur="8s" repeatCount="indefinite"/></g>
+ <circle cx="180" cy="175" r="72" stroke="#155e75"/>
+</g>
+<g><path d="M180 175L180 45A130 130 0 0 1 245 62Z" fill="#38bdf8" opacity=".13"/><path d="M180 175V45" stroke="#7dd3fc" opacity=".7"/><animateTransform attributeName="transform" type="rotate" from="0 180 175" to="360 180 175" dur="6s" repeatCount="indefinite"/></g>
+<path d="M180 120L228 147V203L180 230L132 203V147Z" fill="#0c2435" stroke="#7dd3fc" stroke-width="2"><animate attributeName="stroke-opacity" values=".5;1;.5" dur="3s" repeatCount="indefinite"/></path>
+<text x="180" y="186" fill="#e0f2fe" font-family="monospace" font-size="34" text-anchor="middle">AM</text>
+<path d="M315 175H345L365 150H960 M365 250H870L895 225H960" fill="none" stroke="#155e75"/>
+<g font-family="monospace"><text x="365" y="83" fill="#38bdf8" font-size="14" letter-spacing="3">ENGINEERING // PORTFOLIO</text><text x="360" y="139" fill="#f1f5f9" font-size="56" font-weight="bold">AUM MANGE</text><text x="365" y="186" fill="#7dd3fc" font-size="16" letter-spacing="1">CYBERSECURITY · SYSTEMS · INFRASTRUCTURE</text><text x="365" y="220" fill="#94a3b8" font-size="15">Understanding technology beyond abstraction.</text><text x="387" y="290" fill="#4ade80" font-size="13">SYSTEM ONLINE</text><text x="960" y="290" text-anchor="end" fill="#38bdf8" font-size="13">MARK // 01</text></g>
+<circle cx="373" cy="285" r="5" fill="#4ade80"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+<g fill="#7dd3fc"><circle r="3"><animateMotion path="M315 175H345L365 150H960" dur="5s" repeatCount="indefinite"/></circle><circle r="2"><animateMotion path="M365 250H870L895 225H960" dur="7s" repeatCount="indefinite"/></circle></g>
+<g clip-path="url(#panel)"><rect x="12" y="-50" width="976" height="45" fill="url(#beam)"><animate attributeName="y" from="-50" to="350" dur="9s" repeatCount="indefinite"/></rect></g>
+<path d="M15 55V15H55 M945 15H985V55 M15 295V335H55 M945 335H985V295" fill="none" stroke="#38bdf8" stroke-width="2"/>
+</svg>
