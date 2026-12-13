@@ -90,3 +90,18 @@ A personal home lab developed by repurposing legacy hardware into a Linux-based 
 *Understanding technology beyond abstraction.*
 
 </div>
+
+---
+
+## Contribution Activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AumMange01/AumMange01/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AumMange01/AumMange01/output/github-snake.svg">
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/AumMange01/AumMange01/output/github-snake.svg">
+</picture>
+
+</div>
+
