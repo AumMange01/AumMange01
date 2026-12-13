@@ -1,7 +1,9 @@
 
 <div align="center">
 
-# AUM MANGE
+
+<img src="./stark-banner.svg" width="100%" alt="Aum Mange - Engineering Portfolio" />
+
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Cybersecurity;Systems+Engineering;Computing+Infrastructure;Understand.+Build.+Secure." alt="Typing SVG" />
 
