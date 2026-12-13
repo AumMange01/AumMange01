@@ -106,4 +106,7 @@ A personal home lab developed by repurposing legacy hardware into a Linux-based 
 </picture>
 
 </div>
+## Technical Documentation
+
+- [Hardware Specifications and Performance Baseline](docs/hardware.md)
 
